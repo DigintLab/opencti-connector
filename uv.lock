@@ -1070,7 +1070,7 @@ wheels = [
 
 [[package]]
 name = "pycti"
-version = "7.261119.0"
+version = "7.261127.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "boto3" },
@@ -1092,9 +1092,9 @@ dependencies = [
     { name = "stix2" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ad/5a/3483b885668521d8c78ce18b367634ca2ea8cbddd3c8c7643f577bac9f47/pycti-7.261119.0.tar.gz", hash = "sha256:1faf9229574d03c9ed0768fdec577aa8c02a208f50c1718c8ada53a27e920b66", size = 299336, upload-time = "2026-11-19T14:12:54.21Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e0/37/dfa4dd14e1bfa33a46958c6136924d8cc5c1a73df654f4b8b57f125dce74/pycti-7.261127.0.tar.gz", hash = "sha256:ea7ee019b4475a1292c2ec9a6288a8a9719a58bfd7f80612bf89da587e5d167c", size = 304162, upload-time = "2026-11-27T10:02:41.48Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/76/b6a98f87f385909c2aa2351718e0f48056749337f6aa6aafab7b433a6a9b/pycti-7.261119.0-py3-none-any.whl", hash = "sha256:ddcdc6c76155a4febc3b2be2c36698375dac9bfd3dc0b9ca7b4457f874722c2c", size = 391553, upload-time = "2026-11-19T14:12:52.737Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/26/96770362baa3d13485aab838b1037a4b87b2d9411b14a67e09f5b6be7583/pycti-7.261127.0-py3-none-any.whl", hash = "sha256:7dcdcebef5a47f5ac1450bcd8d55147906cb1b52d3e8c05ca38d61922c7bca9b", size = 396899, upload-time = "2026-11-27T10:02:39.792Z" },
 ]
 
 [[package]]
